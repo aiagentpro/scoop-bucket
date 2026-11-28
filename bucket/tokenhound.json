@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "description": "Find the AI keys your coding agents have spread and see which are live",
+  "homepage": "https://github.com/aiagentpro/tokenhound",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/aiagentpro/tokenhound/releases/download/v1.0.0/tokenhound_1.0.0_windows_amd64.zip",
+      "hash": "00a2d5589d7565e5bbd592ed9252659ea2d1d4331c6425f6454f6fa75ec8f4b3"
+    },
+    "arm64": {
+      "url": "https://github.com/aiagentpro/tokenhound/releases/download/v1.0.0/tokenhound_1.0.0_windows_arm64.zip",
+      "hash": "ae2e03afd4f3a2ae418dcbf4fb0d28c202415b897a411baead45fd1500232b16"
+    }
+  },
+  "bin": "tokenhound.exe"
+}
